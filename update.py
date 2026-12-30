@@ -217,6 +217,13 @@ Safety badges: 🛡has skill file / 🚫no skill file / ⚠ships scripts (review
 
 Full ranked list with Chinese descriptions: [README.md](README.md) · Live catalog: https://hooerlab.github.io/{HUB}/
 
+## 🇨🇳 Domestic AI channel (all major Chinese agent platforms)
+Skills here also work on Chinese agent platforms — filter by platform in the live catalog, each card has copy-paste prompts:
+- **Installable (SKILL.md)**: Tencent WorkBuddy · Alibaba QwenWork · DeepSeek Harness · Kimi Agent · Coze · Zhipu AutoClaw/GLM
+- **Agent-square (build-an-agent prompts)**: Doubao · Tencent Yuanbao · iFlytek Spark · MiniMax · StepFun
+- **Shut down**: Baidu Wenxin agent platform (closed 2026-12-31) — not recommended
+Mainland mirror: replace github.com with kkgithub.com.
+
 ## 🚫 Pitfalls
 - Invite-code "skill collections" with only a README and no real skill files — skip them.
 - Tools that hijack your web session (muse4ai-style) risk bans — keep them off your main account.
@@ -234,6 +241,50 @@ Want a skill that does not exist yet? Leave a wish in the [wishing pool](https:/
 Open an issue with the repo link and a one-line description. Skills that fail verification 3 days in a row are delisted automatically.
 """
 
+# ---- 国产智能体频道：平台一个不落（写死逻辑，防每日冲掉）----
+# 类型：skill=能装SKILL.md/技能；agent=智能体广场型（建智能体话术）；stopped=已停服如实标注
+DOMESTIC_PLATFORMS = [
+ {"name":"豆包","type":"agent","note":"字节豆包智能体广场：建智能体填设定/知识库，不能直接装SKILL.md"},
+ {"name":"腾讯元宝","type":"agent","note":"元宝服务商Skill需开放平台申请，普通用户走智能体/服务入口"},
+ {"name":"WorkBuddy","type":"skill","note":"腾讯WorkBuddy SkillHub 7万+Skills，兼容OpenClaw/SKILL.md"},
+ {"name":"千问办公","type":"skill","note":"阿里千问办公Skill广场，SKILL.md文件夹，可贴GitHub链接装"},
+ {"name":"DeepSeek","type":"skill","note":"DeepSeek Harness(dsh)原生技能+MCP，技能放.dsh/skills"},
+ {"name":"Kimi","type":"skill","note":"Kimi Agent内置技能，支持Skill/MCP"},
+ {"name":"Coze","type":"skill","note":"扣子Coze技能商店，开发者可发布变现"},
+ {"name":"智谱","type":"skill","note":"智谱AutoClaw内置50+技能，GLM兼容Claude Code等工具"},
+ {"name":"讯飞星火","type":"agent","note":"星火智能体平台：建智能体填设定，无SKILL.md直装"},
+ {"name":"MiniMax","type":"agent","note":"MiniMax Agent/海螺：通用Agent与智能体入口，无SKILL.md直装"},
+ {"name":"阶跃跃问","type":"agent","note":"阶跃跃问/冒泡鸭智能体平台：预置+定制智能体，无SKILL.md直装"},
+ {"name":"文心一言","type":"stopped","note":"文心智能体平台已停服（2026-12-31停），不推荐新建"},
+]
+DOMESTIC_TEMPLATES = {
+ "WorkBuddy": "在腾讯 WorkBuddy 里帮我审查并安装这个技能（SKILL.md 格式，装前先看脚本，有风险先告诉我）：{url}",
+ "千问办公": "在阿里千问办公 Skill 广场帮我安装这个技能（贴 GitHub 链接即可，装前先审查）：{url}",
+ "DeepSeek": "在 DeepSeek Harness 里帮我审查并安装这个技能（放到 .dsh/skills，装前先看脚本）：{url}",
+ "Kimi": "在 Kimi Agent 里帮我审查并安装这个技能（装前先看 SKILL.md 和脚本）：{url}",
+ "Coze": "在扣子 Coze 技能商店帮我找/安装这个技能的对应版本，找不到就按仓库说明手动导入：{url}",
+ "智谱": "在智谱 AutoClaw/GLM 里帮我审查并安装这个技能（装前先看脚本）：{url}",
+}
+AGENT_TEMPLATE = "在{pl}里帮我建一个智能体：打开智能体广场点「创建智能体」，把这个仓库的 SKILL.md/说明 {url} 作为设定描述和知识库填进去，名称和简介按仓库内容写，建好后先测试再发布。"
+def domestic_for(item):
+    """依据：seed显式标注优先；有SKILL.md标兼容技能型国产平台+智能体广场型可建智能体；无技能文件如实标仅供参考。"""
+    url = item.get("url") or f"https://github.com/{item['repo']}"
+    explicit = item.get("domestic_platforms")
+    skill_plats = [x["name"] for x in DOMESTIC_PLATFORMS if x["type"]=="skill"]
+    agent_plats = [x["name"] for x in DOMESTIC_PLATFORMS if x["type"]=="agent"]
+    if explicit:
+        plats = list(explicit); note = "国产专属/已标注适配"
+        agents = agent_plats if (item.get("security") or {}).get("has_skill_file") else []
+    elif (item.get("security") or {}).get("has_skill_file"):
+        plats = skill_plats; agents = agent_plats
+        note = "含 SKILL.md：技能型平台可直接装，智能体广场型可按话术建智能体"
+    else:
+        plats = []; agents = []; note = "无技能文件，国产平台仅供参考、不可直接装"
+    return {"platforms": plats, "agents": agents, "note": note,
+            "install": {pl: DOMESTIC_TEMPLATES[pl].format(url=url) for pl in plats if pl in DOMESTIC_TEMPLATES},
+            "build_agent": {pl: AGENT_TEMPLATE.format(pl=pl, url=url) for pl in agents},
+            "mirror": f"https://kkgithub.com/{item['repo']}"}
+
 def main(offline=False, discover_on=True):
     seed = json.loads((ROOT/"skills_seed.json").read_text(encoding="utf-8"))
     # 上一轮自动发现的条目存在 skills.json 里，合并回来持久化（workflow 不提交 seed 文件也能累积）
@@ -242,7 +293,7 @@ def main(offline=False, discover_on=True):
         known0 = {x["repo"] for x in seed}
         for x in json.loads(prev.read_text(encoding="utf-8")).get("skills", []):
             if x["repo"] not in known0 and not any(b in x["repo"].lower() for b in BLOCK):
-                seed.append({k: x[k] for k in ("repo","name","cat","zh","verdict","install","tested","tested_note","security") if k in x})
+                seed.append({k: x[k] for k in ("repo","name","cat","zh","verdict","install","tested","tested_note","security","domestic_platforms") if k in x})
     seed = [normalize(s) for s in seed]
     new = [] if (offline or not discover_on) else discover({s["repo"] for s in seed})
     if new:
@@ -302,6 +353,7 @@ def main(offline=False, discover_on=True):
         item["platform"] = ("Claude Code" if "claude" in r or "anthropic" in r
                             else "OpenClaw" if "openclaw" in r or "clawhub" in r
                             else "MCP" if s["cat"] == "MCP" else "全平台")
+        item["domestic"] = domestic_for(item)
         item.setdefault("name", s["repo"].split("/")[-1])
         out.append(item)
     # 第二阶段：文件树安全检查（限流/失败时保留上一版字段，未知如实标未知，不中断）
@@ -320,11 +372,11 @@ def main(offline=False, discover_on=True):
     out.sort(key=lambda x: -(x["stars"] or 0))
     if dead > len(out) // 2:
         print("ABORT: 多数验活失败（疑似限流），保留上一版数据不覆盖"); return
-    data = {"generated": today, "total": len(out), "alive": len(out)-dead, "skills": out}
+    data = {"generated": today, "total": len(out), "alive": len(out)-dead, "domestic_platforms": DOMESTIC_PLATFORMS, "skills": out}
     (ROOT/"skills.json").write_text(json.dumps(data, ensure_ascii=False, separators=(",",":")), encoding="utf-8")
     tested_n = sum(1 for s in out if s.get("tested"))
     rows = "\n".join(
-        f"| {i+1} | [{s['name']}]({s['url']}){' 🧪已实测' if s.get('tested') else ''} | {s['cat']} | {'⭐'+format(s['stars'],',') if s['stars'] is not None else '❌失效'} | {s['updated'] or '-'} | {s['verdict']} | {sec_badge(s)} | {s['zh']}{'（'+s['tested_note']+'）' if s.get('tested_note') else ''} |"
+        f"| {i+1} | [{s['name']}]({s['url']}){' 🧪已实测' if s.get('tested') else ''} | {s['cat']} | {'⭐'+format(s['stars'],',') if s['stars'] is not None else '❌失效'} | {s['updated'] or '-'} | {s['verdict']} | {sec_badge(s)} | {s['zh']}{'（'+s['tested_note']+'）' if s.get('tested_note') else ''}{' 🇨🇳'+'/'.join(s['domestic']['platforms']) if s.get('domestic',{}).get('platforms') else ''} |"
         for i,s in enumerate(out))
     readme = f"""**中文** | [English](README.en.md)
 
@@ -357,6 +409,13 @@ def main(offline=False, discover_on=True):
 |---|---|---|---|---|---|---|---|
 {rows}
 
+## 🇨🇳 国产智能体频道（平台一个不落）
+用国产智能体也能装技能，12 个主流平台全覆盖，活目录点「🇨🇳 国产智能体」筛选、按平台过滤，卡片上有每个平台的一键话术：
+- **能装技能（SKILL.md）**：腾讯 WorkBuddy（SkillHub 7万+Skills）· 阿里千问办公（Skill广场贴GitHub链接装）· DeepSeek Harness（.dsh/skills）· Kimi Agent · 扣子 Coze（技能商店）· 智谱 AutoClaw/GLM
+- **智能体广场型（建智能体话术）**：豆包 · 腾讯元宝 · 讯飞星火 · MiniMax/海螺 · 阶跃跃问/冒泡鸭——不能直装 SKILL.md，卡片话术教你把技能说明填成智能体设定
+- **已停服**：文心智能体平台（2026-12-31停），不推荐新建；腾讯元器亦已停服
+兼容依据：含 SKILL.md 或仓库已标注适配；无技能文件的如实标仅供参考。大陆打开 GitHub 慢可用镜像 kkgithub.com（把 github.com 换成 kkgithub.com）。
+
 ## 🚫 避坑名单
 > - **邀请码导流型「技能大合集」**：仓库里只有 README+邀请码、没有真技能文件的，别装。
 > - **接管网页会话型工具**（如 muse4ai 类）：有 Meta 条款与封号风险，主力号别碰。
@@ -385,7 +444,7 @@ def main(offline=False, discover_on=True):
         new_label = "🆕 近期更新（今日无新增收录）"
         new_x = "今日无新增收录，存量技能继续每天验活。"
     lines = [f"# ⚡ {'Muse' if HUB=='muse-zh-hub' else 'AI'} 中文技能日报 · {today}", "",
-             f"收录 {len(out)} 个技能 · 今日存活 {len(out)-dead}/{len(out)} · 🧪已实测 {tested_n} 个", "",
+             f"收录 {len(out)} 个技能 · 今日存活 {len(out)-dead}/{len(out)} · 🧪已实测 {tested_n} 个 · 🇨🇳国产智能体频道12平台全覆盖 {sum(1 for x in out if x.get('domestic',{}).get('platforms'))} 个可在 WorkBuddy/千问办公/DeepSeek/Kimi/Coze 装", "",
              f"![今日数据卡](card.svg)", "", f"## {new_label}"]
     lines += [f"- **{x['name']}** ⭐{x['stars']:,} — {x['zh']} {x['url']}" if x['stars'] else f"- **{x['name']}** — {x['zh']}" for x in new_today]
     lines += ["", "## 🏆 星数前五"]

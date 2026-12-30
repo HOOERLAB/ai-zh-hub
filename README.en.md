@@ -3,7 +3,7 @@
 # ⚡ ai-zh-hub — AI Skill Hub (Chinese, all platforms)
 
 The flagship hub by [HOOERLAB](https://github.com/HOOERLAB): agent skills for **Claude Code / Codex / OpenClaw / MCP / prompts**, with Chinese descriptions, star counts, safety badges, and one-click install prompts. Every listed repo is verified alive daily.
-As of 2026-12-30: **41 skills listed, 41/41 alive today, 4 hands-on tested (🧪)**. Live catalog: https://hooerlab.github.io/ai-zh-hub/
+As of 2026-12-30: **56 skills listed, 56/56 alive today, 4 hands-on tested (🧪)**. Live catalog: https://hooerlab.github.io/ai-zh-hub/
 Using Muse only? See the Muse zone: [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub).
 
 ## 🚀 How to install a skill
@@ -54,18 +54,25 @@ Please review and install this skill bundle (🎬 Video trio) one by one. Check 
 ## 🏆 Top 10 by stars (auto-updated daily in the Chinese README)
 | # | Skill | Category | Stars | Rating |
 |---|---|---|---|---|
-| 1 | [Superpowers](https://github.com/obra/superpowers) 🧪tested | 编程 | ⭐345,808 | 推荐 |
-| 2 | [ECC](https://github.com/affaan-m/ECC) | 编程 | ⭐331,956 | 推荐 |
-| 3 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 编程 | ⭐244,030 | 推荐 |
-| 4 | [skills](https://github.com/anthropics/skills) 🧪tested | 官方技能库 | ⭐213,647 | 推荐 |
-| 5 | [prompts.chat](https://github.com/f/prompts.chat) | 提示词 | ⭐181,834 | 参考 |
-| 6 | [graphify](https://github.com/Graphify-Labs/graphify) | 编程 | ⭐166,847 | 推荐 |
-| 7 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 搜索 | ⭐130,971 | 推荐 |
-| 8 | [caveman](https://github.com/JuliusBrussee/caveman) | 编程 | ⭐129,540 | 参考 |
-| 9 | [archify](https://github.com/tt-a1i/archify) | 设计 | ⭐115,679 | 推荐 |
-| 10 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 搜索 | ⭐111,067 | 参考 |
+| 1 | [Superpowers](https://github.com/obra/superpowers) 🧪tested | 编程 | ⭐345,838 | 推荐 |
+| 2 | [ECC](https://github.com/affaan-m/ECC) | 编程 | ⭐331,977 | 推荐 |
+| 3 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 工具 | ⭐302,771 | 推荐 |
+| 4 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 编程 | ⭐244,043 | 推荐 |
+| 5 | [skills](https://github.com/anthropics/skills) 🧪tested | 官方技能库 | ⭐213,663 | 推荐 |
+| 6 | [prompts.chat](https://github.com/f/prompts.chat) | 提示词 | ⭐181,836 | 参考 |
+| 7 | [graphify](https://github.com/Graphify-Labs/graphify) | 编程 | ⭐166,883 | 推荐 |
+| 8 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 搜索 | ⭐131,003 | 推荐 |
+| 9 | [caveman](https://github.com/JuliusBrussee/caveman) | 编程 | ⭐129,551 | 参考 |
+| 10 | [archify](https://github.com/tt-a1i/archify) | 设计 | ⭐115,709 | 推荐 |
 
 Full ranked list with Chinese descriptions: [README.md](README.md) · Live catalog: https://hooerlab.github.io/ai-zh-hub/
+
+## 🇨🇳 Domestic AI channel (all major Chinese agent platforms)
+Skills here also work on Chinese agent platforms — filter by platform in the live catalog, each card has copy-paste prompts:
+- **Installable (SKILL.md)**: Tencent WorkBuddy · Alibaba QwenWork · DeepSeek Harness · Kimi Agent · Coze · Zhipu AutoClaw/GLM
+- **Agent-square (build-an-agent prompts)**: Doubao · Tencent Yuanbao · iFlytek Spark · MiniMax · StepFun
+- **Shut down**: Baidu Wenxin agent platform (closed 2026-12-31) — not recommended
+Mainland mirror: replace github.com with kkgithub.com.
 
 ## 🚫 Pitfalls
 - Invite-code "skill collections" with only a README and no real skill files — skip them.
