@@ -72,7 +72,6 @@ Skills here also work on Chinese agent platforms — filter by platform in the l
 - **Installable (SKILL.md)**: Tencent WorkBuddy · Alibaba QwenWork · DeepSeek Harness · Kimi Agent · Coze · Zhipu AutoClaw/GLM
 - **Agent-square (build-an-agent prompts)**: Doubao · Tencent Yuanbao · iFlytek Spark · MiniMax · StepFun
 - **Shut down**: Baidu Wenxin agent platform (closed 2026-12-31) — not recommended
-Mainland download: each card's ⬇️ Mainland download button fetches the repo zip via gh-proxy (direct download, no manual URL conversion).
 
 ## 🚫 Pitfalls
 - Invite-code "skill collections" with only a README and no real skill files — skip them.
