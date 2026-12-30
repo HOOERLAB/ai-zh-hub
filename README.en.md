@@ -1,0 +1,84 @@
+[中文](README.md) | **English**
+
+# ⚡ ai-zh-hub — AI Skill Hub (Chinese, all platforms)
+
+The flagship hub by [HOOERLAB](https://github.com/HOOERLAB): agent skills for **Claude Code / Codex / OpenClaw / MCP / prompts**, with Chinese descriptions, star counts, safety badges, and one-click install prompts. Every listed repo is verified alive daily.
+As of 2026-12-30: **41 skills listed, 41/41 alive today, 4 hands-on tested (🧪)**. Live catalog: https://hooerlab.github.io/ai-zh-hub/
+Using Muse only? See the Muse zone: [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub).
+
+## 🚀 How to install a skill
+Send the repo link to your AI assistant (Claude Code, Codex, OpenClaw, Muse, ...) and say "install this skill" — it reviews and installs it for you.
+Ratings: **推荐 (Recommended)** = hand-picked, install first · **参考 (Reference)** = depends on your needs · **收录 (Listed)** = auto-discovered, Chinese review pending · **谨慎 (Caution)** = huge mixed collections, review one by one. **🧪tested** means we actually installed/verified it (4 so far) — no fake badges.
+Safety badges: 🛡has skill file / 🚫no skill file / ⚠ships scripts (review before installing) / ✅no scripts / 📜license / 🗄archived / 🕐days since last update. Unknown means the check could not run (e.g. API rate limit) — we label it unknown instead of guessing.
+
+## 🎁 Starter bundles (copy the whole set to your AI assistant)
+### 🌱 Starter trio
+- **skills** (https://github.com/anthropics/skills) — Anthropic's official skill library, the SKILL.md standard source, 🧪tested
+- **Superpowers** (https://github.com/obra/superpowers) — Requirements/TDD/review workflow for coding agents, 🧪tested
+- **Agent-Reach** (https://github.com/Panniantong/Agent-Reach) — Give your agent eyes: read X/Reddit/YouTube/Xiaohongshu
+
+Copy-paste install prompt (send to your AI assistant):
+```
+Please review and install this skill bundle (🌱 Starter trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
+1. skills: https://github.com/anthropics/skills (Anthropic's official skill library, the SKILL.md standard source, 🧪tested)
+2. Superpowers: https://github.com/obra/superpowers (Requirements/TDD/review workflow for coding agents, 🧪tested)
+3. Agent-Reach: https://github.com/Panniantong/Agent-Reach (Give your agent eyes: read X/Reddit/YouTube/Xiaohongshu)
+```
+
+### 💰 Money-making trio
+- **marketingskills** (https://github.com/coreyhaines31/marketingskills) — Marketing skills: conversion, copywriting, SEO, analytics, 🧪tested
+- **Muse UGC Skills** (https://github.com/Frio99/muse-ugc-skills) — AI UGC ad-video workflow: script to finished clip
+- **fire-your-seo-agency** (https://github.com/leopard627/fire-your-seo-agency) — SEO/AEO/GEO audit so AI search can find you
+
+Copy-paste install prompt (send to your AI assistant):
+```
+Please review and install this skill bundle (💰 Money-making trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
+1. marketingskills: https://github.com/coreyhaines31/marketingskills (Marketing skills: conversion, copywriting, SEO, analytics, 🧪tested)
+2. Muse UGC Skills: https://github.com/Frio99/muse-ugc-skills (AI UGC ad-video workflow: script to finished clip)
+3. fire-your-seo-agency: https://github.com/leopard627/fire-your-seo-agency (SEO/AEO/GEO audit so AI search can find you)
+```
+
+### 🎬 Video trio
+- **Muse Video Prompt** (https://github.com/masonmosen/muse-video-prompt-skill) — Six-part video prompts + long-form stitching + frame checks, 🧪tested
+- **Muse Video Prompts** (https://github.com/apimodels/muse-video-prompts) — 204 viral video prompts from X, adapt one to your topic
+- **Muse-animated-short-film** (https://github.com/sonlovinbot-team/Muse-animated-short-film) — AI animated shorts: idea to MP4 with script/keyframes/voice/edit
+
+Copy-paste install prompt (send to your AI assistant):
+```
+Please review and install this skill bundle (🎬 Video trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
+1. Muse Video Prompt: https://github.com/masonmosen/muse-video-prompt-skill (Six-part video prompts + long-form stitching + frame checks, 🧪tested)
+2. Muse Video Prompts: https://github.com/apimodels/muse-video-prompts (204 viral video prompts from X, adapt one to your topic)
+3. Muse-animated-short-film: https://github.com/sonlovinbot-team/Muse-animated-short-film (AI animated shorts: idea to MP4 with script/keyframes/voice/edit)
+```
+
+## 🏆 Top 10 by stars (auto-updated daily in the Chinese README)
+| # | Skill | Category | Stars | Rating |
+|---|---|---|---|---|
+| 1 | [Superpowers](https://github.com/obra/superpowers) 🧪tested | 编程 | ⭐345,808 | 推荐 |
+| 2 | [ECC](https://github.com/affaan-m/ECC) | 编程 | ⭐331,956 | 推荐 |
+| 3 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 编程 | ⭐244,030 | 推荐 |
+| 4 | [skills](https://github.com/anthropics/skills) 🧪tested | 官方技能库 | ⭐213,647 | 推荐 |
+| 5 | [prompts.chat](https://github.com/f/prompts.chat) | 提示词 | ⭐181,834 | 参考 |
+| 6 | [graphify](https://github.com/Graphify-Labs/graphify) | 编程 | ⭐166,847 | 推荐 |
+| 7 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 搜索 | ⭐130,971 | 推荐 |
+| 8 | [caveman](https://github.com/JuliusBrussee/caveman) | 编程 | ⭐129,540 | 参考 |
+| 9 | [archify](https://github.com/tt-a1i/archify) | 设计 | ⭐115,679 | 推荐 |
+| 10 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 搜索 | ⭐111,067 | 参考 |
+
+Full ranked list with Chinese descriptions: [README.md](README.md) · Live catalog: https://hooerlab.github.io/ai-zh-hub/
+
+## 🚫 Pitfalls
+- Invite-code "skill collections" with only a README and no real skill files — skip them.
+- Tools that hijack your web session (muse4ai-style) risk bans — keep them off your main account.
+- Account/credit sellers are unrelated to this hub; use at your own risk.
+
+## 🌠 Wishing pool & custom skills
+Want a skill that does not exist yet? Leave a wish in the [wishing pool](https://github.com/HOOERLAB/ai-zh-hub/issues/new?template=wish.yml) and we will find or list an alternative. Custom skill development: **¥99 per skill** — describe your needs in the wishing pool.
+
+## ⚡ HOOERLAB matrix
+| 📱 [zemo-lab](https://github.com/HOOERLAB/zemo-lab) | 🤖 [local-ai-guide](https://github.com/HOOERLAB/local-ai-guide) | 🧩 [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub) | 🧩 ai-zh-hub (this repo) |
+|---|---|---|---|
+| Chinese sideloading source, verified daily | Local uncensored AI guide, updated weekly | Muse zone: Muse-installable skills | All-platform flagship hub |
+
+## 📮 Submit a skill
+Open an issue with the repo link and a one-line description. Skills that fail verification 3 days in a row are delisted automatically.
