@@ -120,7 +120,7 @@ const secBadge=x=>{const s=x.security||{};const p=[];
   return p.join(" · ")};
 const vc=v=>v==="推荐"?"rec":v==="谨慎"?"warn-t":"ref";
 const domCompat=x=>!!(((x.domestic||{}).platforms||[]).length||((x.domestic||{}).agents||[]).length);
-const promptBtn=([pl,txt,kind])=>`<button class="copy" style="padding:5px 12px;font-size:12px${kind==="build"?";opacity:.85":""}" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='${true?"Copied ✓":"已复制 ✓"}'" data-t="${txt.replace(/"/g,"&quot;")}">${pl} ${kind==="install"?(true?"install prompt":"安装话术"):(true?"build-agent prompt":"建智能体话术")}</button>`;
+const promptBtn=([pl,txt,kind])=>`<button class="copy" style="padding:5px 12px;font-size:12px${kind==="build"?";opacity:.85":""}" onclick="copyTxt(this.dataset.t,this,'${true?"Copied ✓":"已复制 ✓"}')" data-t="${txt.replace(/"/g,"&quot;")}">${pl} ${kind==="install"?(true?"install prompt":"安装话术"):(true?"build-agent prompt":"建智能体话术")}</button>`;
 const domesticBlock=x=>{if(!x.domestic)return "";const d=x.domestic;
   const all=[...Object.entries(d.install||{}).map(([pl,txt])=>[pl,txt,"install"]),...Object.entries(d.build_agent||{}).map(([pl,txt])=>[pl,txt,"build"])];
   const sel=(dom!=="全部"&&dom!=="国产兼容")?all.filter(([pl])=>pl===dom):null;
@@ -177,4 +177,4 @@ if(ci<=line.length){el.innerHTML=buf+line.slice(0,ci);ci++;setTimeout(type,42)}
 else{buf+=line+'<br>';li++;ci=0;
 if(li>=lines.length){setTimeout(function(){buf='';li=0;type()},3800)}else setTimeout(type,420)}})();
 })();
-</script></body></html>
+</script><script>window.copyTxt=function(t,btn,label){function done(){if(btn)btn.textContent=label||'已复制 ✓'}if(navigator.clipboard&&window.isSecureContext){navigator.clipboard.writeText(t).then(done).catch(function(){fallback()})}else fallback();function fallback(){var ta=document.createElement('textarea');ta.value=t;ta.style.position='fixed';ta.style.opacity='0';document.body.appendChild(ta);ta.focus();ta.select();try{document.execCommand('copy');done()}catch(e){prompt('长按复制这段话术：',t)}document.body.removeChild(ta)}};</script></body></html>
