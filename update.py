@@ -283,7 +283,7 @@ def domestic_for(item):
     return {"platforms": plats, "agents": agents, "note": note,
             "install": {pl: DOMESTIC_TEMPLATES[pl].format(url=url) for pl in plats if pl in DOMESTIC_TEMPLATES},
             "build_agent": {pl: AGENT_TEMPLATE.format(pl=pl, url=url) for pl in agents},
-            "mirror": f"https://kkgithub.com/{item['repo']}"}
+            "mirror": f"https://gh-proxy.com/https://github.com/{item['repo']}"}
 
 def main(offline=False, discover_on=True):
     seed = json.loads((ROOT/"skills_seed.json").read_text(encoding="utf-8"))
