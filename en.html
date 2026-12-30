@@ -105,7 +105,7 @@ footer{color:#8b7bb8;font-size:12.5px;margin-top:34px;text-align:center;line-hei
 <footer>Verified daily at 08:30 (UTC+8) · dead skills auto-removed after 3 failed checks · submit via Issue · <a style="color:#a78bfa" href="https://github.com/HOOERLAB/ai-zh-hub/issues/new?template=wish.yml">Wish Pool / Custom Skill (99 CNY)</a> · <a style="color:#a78bfa" href="https://github.com/HOOERLAB/ai-zh-hub">⭐ Star</a> · <a style="color:#a78bfa" href="index.html">🌐 中文</a></footer>
 </div>
 <script>
-let DATA=null,cat="全部",plat="全部平台",verdict="全部评级",onlyTested=false,sortMode="stars",dom="全部国产";
+let DATA=null,cat="全部",plat="全部平台",verdict="全部评级",onlyTested=false,sortMode="stars",dom="全部";
 
 const CAT_EN={"全部":"All","合集":"Collections","编程":"Coding","搜索":"Search","视频":"Video","赚钱":"Money","学术":"Academic","官方技能库":"Official","设计":"Design","MCP":"MCP","进化":"Self-improve","提示词":"Prompts","安全":"Security","工具":"Tools","语音":"Voice"};
 const VERDICT_EN={"全部评级":"All ratings","推荐":"Recommended","参考":"Reference","收录":"Listed","谨慎":"Caution"};
@@ -119,6 +119,14 @@ const secBadge=x=>{const s=x.security||{};const p=[];
   if(s.updated_days!=null)p.push("🕐 updated "+s.updated_days+"d ago");
   return p.join(" · ")};
 const vc=v=>v==="推荐"?"rec":v==="谨慎"?"warn-t":"ref";
+const domCompat=x=>!!(((x.domestic||{}).platforms||[]).length||((x.domestic||{}).agents||[]).length);
+const promptBtn=([pl,txt,kind])=>`<button class="copy" style="padding:5px 12px;font-size:12px${kind==="build"?";opacity:.85":""}" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='${true?"Copied ✓":"已复制 ✓"}'" data-t="${txt.replace(/"/g,"&quot;")}">${pl} ${kind==="install"?(true?"install prompt":"安装话术"):(true?"build-agent prompt":"建智能体话术")}</button>`;
+const domesticBlock=x=>{if(!x.domestic)return "";const d=x.domestic;
+  const all=[...Object.entries(d.install||{}).map(([pl,txt])=>[pl,txt,"install"]),...Object.entries(d.build_agent||{}).map(([pl,txt])=>[pl,txt,"build"])];
+  const sel=(dom!=="全部"&&dom!=="国产兼容")?all.filter(([pl])=>pl===dom):null;
+  const shown=sel||all.slice(0,2),rest=sel?[]:all.slice(2);
+  return `${(d.platforms||[]).length?`<div class="sec">🇨🇳 ${true?"Installable on":"可装"}: ${d.platforms.join(" / ")}${(d.agents||[]).length?` · ${true?"Agent-square":"智能体广场"}: ${d.agents.join(" / ")}`:""}</div>`:""}
+  <div style="display:flex;gap:8px;flex-wrap:wrap;align-items:center;margin:8px 0"><a class="copy" style="display:inline-block;white-space:nowrap;text-decoration:none;padding:10px 18px" href="${d.mirror}" target="_blank" rel="noopener">⬇️ ${true?"Mainland download":"大陆下载"}</a>${shown.map(promptBtn).join("")}${rest.length?`<span class="moreprompts" style="display:none;gap:6px;flex-wrap:wrap">${rest.map(promptBtn).join("")}</span><button class="copy" style="padding:5px 12px;font-size:12px;background:#2a1052;box-shadow:none" onclick="const m=this.previousElementSibling;const open=m.style.display!=='none';m.style.display=open?'none':'flex';this.textContent=open?'${true?"Show all prompts":"展开全部话术"} (${all.length})':'${true?"Collapse prompts":"收起话术"}'">${true?"Show all prompts":"展开全部话术"} (${all.length})</button>`:""}</div>`};
 fetch("skills.json").then(r=>r.json()).then(d=>{DATA=d;
   const t=d.skills.slice(0,6).map(s=>"⚡ "+s.name.toUpperCase()+" ⭐"+(s.stars?s.stars.toLocaleString():"-")).join(" &nbsp;&nbsp; ")+" &nbsp;&nbsp; ";
   document.getElementById("ticker").innerHTML=t+t;render()});
@@ -130,17 +138,17 @@ function render(){
   document.getElementById("cats").innerHTML=cats.map(c=>`<button class="${c===cat?'on':''}" onclick="cat='${c}';render()">${catEn(c)}</button>`).join("");
   const plats=["全部平台",...new Set(s.map(x=>x.platform||"全平台"))];
   document.getElementById("plats").innerHTML=plats.map(c=>`<button class="${c===plat?'on':''}" onclick="plat='${c}';render()">${platEn(c)}</button>`).join("");
-  const doms=["全部国产",...((DATA.domestic_platforms||[]).map(x=>x.name))];
-  document.getElementById("domplats").innerHTML=doms.map(c=>`<button class="${c===dom?'on':''}" onclick="dom='${c}';render()">${c==="全部国产"?"🇨🇳 Domestic AI":c}</button>`).join("");
+  const doms=["全部","国产兼容",...((DATA.domestic_platforms||[]).map(x=>x.name))];
+  document.getElementById("domplats").innerHTML=doms.map(c=>`<button class="${c===dom?'on':''}" onclick="dom='${c}';render()">${c==="全部"?"All":c==="国产兼容"?"🇨🇳 Domestic AI":c==="文心一言"?"Wenxin (shut down)":c}</button>`).join("");
   const di=(DATA.domestic_platforms||[]).find(x=>x.name===dom);
-  document.getElementById("dominfo").textContent=di?("🇨🇳 "+di.name+"："+di.note):"";
+  document.getElementById("dominfo").textContent=dom==="国产兼容"?("🇨🇳 Domestic AI: showing only the "+s.filter(domCompat).length+" skills with Chinese-platform support — pick a platform for its prompt"):dom==="文心一言"?"🇨🇳 Wenxin: agent platform shut down (2026-12-31), not recommended":di?("🇨🇳 "+di.name+"："+di.note):"";
   const vs=["全部评级",...new Set(s.map(x=>x.verdict))];
   document.getElementById("verdicts").innerHTML=vs.map(c=>`<button class="${c===verdict?'on':''}" onclick="verdict='${c}';render()">${verdictEn(c)}</button>`).join("")
     +`<button class="${onlyTested?'on':''}" onclick="onlyTested=!onlyTested;render()">🧪 Tested only</button>`;
   const sorts=[["stars","⭐ By stars"],["updated","🕐 Recently updated"]];
   document.getElementById("sorts").innerHTML=sorts.map(([k,c])=>`<button class="${sortMode===k?'on':''}" onclick="sortMode='${k}';render()">${c}</button>`).join("");
   const q=document.getElementById("q").value.trim().toLowerCase();
-  let list=s.filter(x=>(cat==="全部"||x.cat===cat)&&(plat==="全部平台"||(x.platform||"全平台")===plat)&&(verdict==="全部评级"||x.verdict===verdict)&&(!onlyTested||x.tested)&&(dom==="全部国产"||((x.domestic||{}).platforms||[]).includes(dom)||((x.domestic||{}).agents||[]).includes(dom))&&(!q||(x.name+(x.desc||"")+x.zh+x.cat+catEn(x.cat)+x.repo).toLowerCase().includes(q)));
+  let list=s.filter(x=>(cat==="全部"||x.cat===cat)&&(plat==="全部平台"||(x.platform||"全平台")===plat)&&(verdict==="全部评级"||x.verdict===verdict)&&(!onlyTested||x.tested)&&(dom==="全部"||(dom==="国产兼容"&&domCompat(x))||((x.domestic||{}).platforms||[]).includes(dom)||((x.domestic||{}).agents||[]).includes(dom))&&(!q||(x.name+(x.desc||"")+x.zh+x.cat+catEn(x.cat)+x.repo).toLowerCase().includes(q)));
   const museScore=x=>((x.repo+x.name+x.zh).toLowerCase().includes("muse")?2:0)+(x.tested?3:0)+(x.verdict==="推荐"?1:0);
   list=list.slice().sort((a,b)=>sortMode==="updated"?(b.updated||"").localeCompare(a.updated||""):sortMode==="muse"?(museScore(b)-museScore(a)||(b.stars||0)-(a.stars||0)):(b.stars||0)-(a.stars||0));
   document.getElementById("list").innerHTML=list.map((x,i)=>`
@@ -149,8 +157,7 @@ function render(){
    <div class="meta">${x.stars!=null?"⭐ "+x.stars.toLocaleString():"❌ dead"} · ${catEn(x.cat)} · ${platEn(x.platform||"全平台")}${x.tested?" · 🧪 Tested":""} · updated ${x.updated||"-"}</div>
    <p class="zh">${x.desc||x.zh}</p>
    <div class="sec">${secBadge(x)}</div>
-   ${(x.domestic&&(x.domestic.platforms||[]).length)?`<div class="sec">🇨🇳 ${true?"Installable on":"可装"}: ${x.domestic.platforms.join(" / ")}${(x.domestic.agents||[]).length?` · ${true?"Agent-square":"智能体广场"}: ${x.domestic.agents.join(" / ")}`:""} · <a style="color:#a78bfa" href="${x.domestic.mirror}" target="_blank" rel="noopener">${true?"Mirror":"大陆镜像"}</a></div>
-   <div style="display:flex;gap:6px;flex-wrap:wrap;margin:6px 0">${Object.entries(x.domestic.install||{}).map(([pl,txt])=>`<button class="copy" style="padding:5px 12px;font-size:12px" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='已复制 ✓'" data-t="${txt.replace(/"/g,"&quot;")}">${pl} ${true?"install prompt":"安装话术"}</button>`).join("")}${Object.entries(x.domestic.build_agent||{}).map(([pl,txt])=>`<button class="copy" style="padding:5px 12px;font-size:12px;opacity:.85" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='已复制 ✓'" data-t="${txt.replace(/"/g,"&quot;")}">${pl} ${true?"build-agent prompt":"建智能体话术"}</button>`).join("")}</div>`:""}
+   ${domesticBlock(x)}
    <button class="copy" onclick="navigator.clipboard.writeText(this.dataset.t);this.textContent='Copied ✓ send it to your AI assistant'" data-t="${('Please review and install this skill: '+x.url+' — read its SKILL.md and any scripts first, warn me about risks, install only when safe, then tell me what it added.').replace(/"/g,"&quot;")}">Copy install prompt</button>
    <div class="rank">${String(i+1).padStart(2,"0")}</div></div>`).join("")
    ||"<p style='color:#b7a8d9'>Nothing found — try another keyword.</p>";

@@ -222,7 +222,7 @@ Skills here also work on Chinese agent platforms — filter by platform in the l
 - **Installable (SKILL.md)**: Tencent WorkBuddy · Alibaba QwenWork · DeepSeek Harness · Kimi Agent · Coze · Zhipu AutoClaw/GLM
 - **Agent-square (build-an-agent prompts)**: Doubao · Tencent Yuanbao · iFlytek Spark · MiniMax · StepFun
 - **Shut down**: Baidu Wenxin agent platform (closed 2026-12-31) — not recommended
-Mainland mirror: replace github.com with kkgithub.com.
+Mainland download: each card's ⬇️ Mainland download button fetches the repo zip via gh-proxy (direct download, no manual URL conversion).
 
 ## 🚫 Pitfalls
 - Invite-code "skill collections" with only a README and no real skill files — skip them.
@@ -283,7 +283,7 @@ def domestic_for(item):
     return {"platforms": plats, "agents": agents, "note": note,
             "install": {pl: DOMESTIC_TEMPLATES[pl].format(url=url) for pl in plats if pl in DOMESTIC_TEMPLATES},
             "build_agent": {pl: AGENT_TEMPLATE.format(pl=pl, url=url) for pl in agents},
-            "mirror": f"https://gh-proxy.com/https://github.com/{item['repo']}"}
+            "mirror": f"https://gh-proxy.com/https://github.com/{item['repo']}/archive/HEAD.zip"}
 
 def main(offline=False, discover_on=True):
     seed = json.loads((ROOT/"skills_seed.json").read_text(encoding="utf-8"))
@@ -414,7 +414,7 @@ def main(offline=False, discover_on=True):
 - **能装技能（SKILL.md）**：腾讯 WorkBuddy（SkillHub 7万+Skills）· 阿里千问办公（Skill广场贴GitHub链接装）· DeepSeek Harness（.dsh/skills）· Kimi Agent · 扣子 Coze（技能商店）· 智谱 AutoClaw/GLM
 - **智能体广场型（建智能体话术）**：豆包 · 腾讯元宝 · 讯飞星火 · MiniMax/海螺 · 阶跃跃问/冒泡鸭——不能直装 SKILL.md，卡片话术教你把技能说明填成智能体设定
 - **已停服**：文心智能体平台（2026-12-31停），不推荐新建；腾讯元器亦已停服
-兼容依据：含 SKILL.md 或仓库已标注适配；无技能文件的如实标仅供参考。大陆打开 GitHub 慢可用镜像 kkgithub.com（把 github.com 换成 kkgithub.com）。
+兼容依据：含 SKILL.md 或仓库已标注适配；无技能文件的如实标仅供参考。大陆打开 GitHub 慢：点活目录卡片上的「⬇️ 大陆下载」按钮，经 gh-proxy 直达下载仓库 zip，不用手动改链接。
 
 ## 🚫 避坑名单
 > - **邀请码导流型「技能大合集」**：仓库里只有 README+邀请码、没有真技能文件的，别装。
