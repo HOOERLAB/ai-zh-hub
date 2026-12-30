@@ -7,9 +7,9 @@
 [![Stars](https://img.shields.io/github/stars/HOOERLAB/ai-zh-hub?style=flat-square&color=238636)](https://github.com/HOOERLAB/ai-zh-hub)
 [![每日验活](https://img.shields.io/github/actions/workflow/status/HOOERLAB/ai-zh-hub/daily.yml?style=flat-square&label=每日验活&color=1f6feb)](https://github.com/HOOERLAB/ai-zh-hub/actions)
 ![收录](https://img.shields.io/badge/收录-56_技能-8957e5?style=flat-square)
-![存活](https://img.shields.io/badge/今日存活-56%2F56-bf3989?style=flat-square)
+![存活](https://img.shields.io/badge/今日存活-55%2F56-bf3989?style=flat-square)
 
-**全平台旗舰 · Claude Code / Codex / OpenClaw / MCP / 提示词通吃 · 每天验活** · 由 [HOOERLAB](https://github.com/HOOERLAB) 维护 · 今日验活 2026-12-30
+**全平台旗舰 · Claude Code / Codex / OpenClaw / MCP / 提示词通吃 · 每天验活** · 由 [HOOERLAB](https://github.com/HOOERLAB) 维护 · 今日验活 2026-12-30（UTC+8）· 中文说明 56/56（0个待补）
 
 ### 👉 [进入活目录](https://hooerlab.github.io/ai-zh-hub/)（搜索 / 分类 / 一键复制安装指令）
 
@@ -20,7 +20,7 @@
 ## 🚀 怎么装技能
 把下表里技能的仓库链接发给你的 AI 助手（Claude Code、Codex、OpenClaw、Muse 等），说一句「装这个技能」——它自己审查、自己装好，你只管用。本仓是全平台旗舰仓；只用 Muse 的去专区 [muse-zh-hub](https://github.com/HOOERLAB/muse-zh-hub)。
 评级：**推荐**=人工精选、值得先装 · **参考**=看需求 · **收录**=自动发现已上榜、中文评测待补 · **谨慎**=量大质杂逐个审查。带 **🧪已实测** 标记的是我们真装过验过的（目前4个），不造假。
-安全徽章：🛡有技能文件 / 🚫无技能文件 / ⚠带脚本（装前先审查）/ ✅无脚本 / 📜许可证 / 🗄已归档 / 🕐最近更新天数；查不到的标「未知」，不编造。
+安全徽章：🛡有技能文件（只认真 SKILL.md）/ 🚫无技能文件 / ⚠带脚本（装前先审查）/ ✅无脚本 / 📜许可证 / 🗄已归档（不计存活）/ ⬇降级（无技能文件/无许可证/已归档）/ 🕐最近更新天数；查不到的标「未知」，不编造。
 
 ## 🎁 新手一键套装（复制整套发给你的AI 助手）
 
@@ -33,10 +33,10 @@
 
 一键复制整套安装指令：
 ```
-Please review and install this skill bundle (🌱 Starter trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
-1. skills: https://github.com/anthropics/skills (Anthropic's official skill library, the SKILL.md standard source, 🧪tested)
-2. Superpowers: https://github.com/obra/superpowers (Requirements/TDD/review workflow for coding agents, 🧪tested)
-3. Agent-Reach: https://github.com/Panniantong/Agent-Reach (Give your agent eyes: read X/Reddit/YouTube/Xiaohongshu)
+请帮我逐个审查并安装这套技能（新手三件套），装之前先看每个仓库的 SKILL.md 和脚本，有风险先告诉我，确认安全再装，装完汇报每个装了什么：
+1. skills：https://github.com/anthropics/skills（Anthropic 官方技能库，SKILL.md 标准源头，🧪已实测）
+2. Superpowers：https://github.com/obra/superpowers（需求分析/TDD/审查流程写代码，🧪已实测）
+3. Agent-Reach：https://github.com/Panniantong/Agent-Reach（给 Agent 装眼睛：读 X/Reddit/YouTube/小红书）
 ```
 
 ### 💰 赚钱三件套
@@ -48,10 +48,10 @@ Please review and install this skill bundle (🌱 Starter trio) one by one. Chec
 
 一键复制整套安装指令：
 ```
-Please review and install this skill bundle (💰 Money-making trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
-1. marketingskills: https://github.com/coreyhaines31/marketingskills (Marketing skills: conversion, copywriting, SEO, analytics, 🧪tested)
-2. Muse UGC Skills: https://github.com/Frio99/muse-ugc-skills (AI UGC ad-video workflow: script to finished clip)
-3. fire-your-seo-agency: https://github.com/leopard627/fire-your-seo-agency (SEO/AEO/GEO audit so AI search can find you)
+请帮我逐个审查并安装这套技能（赚钱三件套），装之前先看每个仓库的 SKILL.md 和脚本，有风险先告诉我，确认安全再装，装完汇报每个装了什么：
+1. marketingskills：https://github.com/coreyhaines31/marketingskills（营销技能包：转化/文案/SEO/数据分析，🧪已实测）
+2. Muse UGC Skills：https://github.com/Frio99/muse-ugc-skills（AI UGC 带货口播全流程：脚本到成片）
+3. fire-your-seo-agency：https://github.com/leopard627/fire-your-seo-agency（SEO/AEO/GEO 审计优化，让 AI 搜索找得到你）
 ```
 
 ### 🎬 视频三件套
@@ -63,10 +63,10 @@ Please review and install this skill bundle (💰 Money-making trio) one by one.
 
 一键复制整套安装指令：
 ```
-Please review and install this skill bundle (🎬 Video trio) one by one. Check each repo's SKILL.md and scripts first, warn me about risks, install only when safe, and report what was installed:
-1. Muse Video Prompt: https://github.com/masonmosen/muse-video-prompt-skill (Six-part video prompts + long-form stitching + frame checks, 🧪tested)
-2. Muse Video Prompts: https://github.com/apimodels/muse-video-prompts (204 viral video prompts from X, adapt one to your topic)
-3. Muse-animated-short-film: https://github.com/sonlovinbot-team/Muse-animated-short-film (AI animated shorts: idea to MP4 with script/keyframes/voice/edit)
+请帮我逐个审查并安装这套技能（视频三件套），装之前先看每个仓库的 SKILL.md 和脚本，有风险先告诉我，确认安全再装，装完汇报每个装了什么：
+1. Muse Video Prompt：https://github.com/masonmosen/muse-video-prompt-skill（视频六段式提示词+长片拼接+抽帧验收，🧪已实测）
+2. Muse Video Prompts：https://github.com/apimodels/muse-video-prompts（204 条 X 上爆款视频提示词合集，挑一条改成你的题材）
+3. Muse-animated-short-film：https://github.com/sonlovinbot-team/Muse-animated-short-film（AI 动画短片：从想法到 MP4，含剧本/关键帧/配音/剪辑）
 ```
 
 
@@ -76,45 +76,45 @@ Please review and install this skill bundle (🎬 Video trio) one by one. Check 
 | 1 | [Superpowers](https://github.com/obra/superpowers) 🧪已实测 | 编程 | ⭐345,838 | 2026-12-25 | 推荐 | 🛡有技能文件 · ⚠带脚本71 · 📜MIT · 🕐5天前更新 | 34万星Agent技能框架：需求分析/TDD/审查流程写代码（已实测：真装过验过（阿澈实测）） 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 2 | [ECC](https://github.com/affaan-m/ECC) | 编程 | ⭐331,977 | 2026-12-30 | 推荐 | 🛡有技能文件 · ⚠带脚本1458 · 📜MIT · 🕐0天前更新 | Agent性能优化系统：技能、本能、记忆、安全与研究优先开发，支持Claude Code、Codex、Cursor等 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 3 | [DeepSeek Harness](https://github.com/deepseek-ai/deepseek-harness) | 工具 | ⭐302,771 | 2026-12-29 | 推荐 | 🛡有技能文件 · ⚠带脚本188 · 📜MIT · 🕐1天前更新 | DeepSeek官方Agent运行时dsh：万物皆插件，原生技能体系+MCP客户端，技能放.dsh/skills 🇨🇳DeepSeek |
-| 4 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 编程 | ⭐244,043 | 2026-04-20 | 推荐 | 🛡有技能文件 · ✅无脚本 · 📜许可证未知 · 🕐254天前更新 | Karpathy 风格编程技能，24 万星现象级 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 5 | [skills](https://github.com/anthropics/skills) 🧪已实测 | 官方技能库 | ⭐213,663 | 2026-12-22 | 推荐 | 🛡有技能文件 · ⚠带脚本79 · 📜许可证未知 · 🕐8天前更新 | Anthropic 官方技能库，SKILL.md 标准源头，Claude/Muse 通用（2026-12-30实测：sparse拉取skills/成功，19个技能目录各有SKILL.md，19/19 frontmatter的name+description齐全，可按目录挑选安装） 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
+| 4 | [andrej-karpathy-skills](https://github.com/multica-ai/andrej-karpathy-skills) | 编程 | ⭐244,043 | 2026-04-20 | 推荐 | 🛡有技能文件 · ✅无脚本 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐254天前更新 | Karpathy 风格编程技能，24 万星现象级 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
+| 5 | [skills](https://github.com/anthropics/skills) 🧪已实测 | 官方技能库 | ⭐213,663 | 2026-12-22 | 推荐 | 🛡有技能文件 · ⚠带脚本79 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐8天前更新 | Anthropic 官方技能库，SKILL.md 标准源头，Claude/Muse 通用（2026-12-30实测：sparse拉取skills/成功，19个技能目录各有SKILL.md，19/19 frontmatter的name+description齐全，可按目录挑选安装） 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 6 | [prompts.chat](https://github.com/f/prompts.chat) | 提示词 | ⭐181,836 | 2026-12-30 | 参考 | 🛡有技能文件 · ⚠带脚本10 · 📜MIT · 🕐0天前更新 | 提示词大全 prompts.chat 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 7 | [graphify](https://github.com/Graphify-Labs/graphify) | 编程 | ⭐166,883 | 2026-12-29 | 推荐 | 🛡有技能文件 · ⚠带脚本943 · 📜Apache-2.0 · 🕐1天前更新 | 把代码库、文档、SQL结构和PDF变成可查询知识图谱，本地解析、每条关系可解释 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 8 | [Agent-Reach](https://github.com/Panniantong/Agent-Reach) | 搜索 | ⭐131,003 | 2026-12-28 | 推荐 | 🛡有技能文件 · ⚠带脚本94 · 📜MIT · 🕐2天前更新 | 给Agent装眼睛：读X/Reddit/YouTube/小红书，13万星 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 9 | [caveman](https://github.com/JuliusBrussee/caveman) | 编程 | ⭐129,551 | 2026-12-29 | 参考 | 🛡有技能文件 · ⚠带脚本169 · 📜Apache-2.0 · 🕐1天前更新 | 给编程Agent省token：更短的回答与工具输出，原文可恢复 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 10 | [archify](https://github.com/tt-a1i/archify) | 设计 | ⭐115,709 | 2026-12-30 | 推荐 | 🛡有技能文件 · ⚠带脚本96 · 📜Apache-2.0 · 🕐0天前更新 | 把想法、计划或代码库做成交互图或一页答案，10种图型含架构诊断与PR讲解 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 11 | [Scrapling](https://github.com/D4Vinci/Scrapling) | 搜索 | ⭐111,079 | 2026-12-26 | 参考 | 🛡有技能文件 · ⚠带脚本180 · 📜BSD-3-Clause · 🕐4天前更新 | 11万星爬取框架，动态页转干净Markdown，带MCP 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 12 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | MCP | ⭐99,740 | 2026-12-29 | 推荐 | 🚫无技能文件 · ✅无脚本 · 📜MIT · 🕐1天前更新 | MCP 服务器精选大全，近 10 万星 |
+| 12 | [awesome-mcp-servers](https://github.com/punkpeye/awesome-mcp-servers) | MCP | ⭐99,740 | 2026-12-29 | 推荐 | 🚫无技能文件 · ✅无脚本 · 📜MIT · ⬇降级(无技能文件) · 🕐1天前更新 | MCP 服务器精选大全，近 10 万星 |
 | 13 | [servers](https://github.com/modelcontextprotocol/servers) | MCP | ⭐93,306 | 2026-12-26 | 推荐 | 🛡有技能文件 · ⚠带脚本74 · 📜MIT · 🕐4天前更新 | MCP 官方服务器合集，9.3 万星 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 14 | [hallmark](https://github.com/Nutlope/hallmark) | 设计 | ⭐73,755 | 2026-11-11 | 参考 | 🛡有技能文件 · ⚠带脚本30 · 📜MIT · 🕐49天前更新 | 反AI流水线味的设计技能，面向Claude Code、Cursor与Codex 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 15 | [marketingskills](https://github.com/coreyhaines31/marketingskills) 🧪已实测 | 赚钱 | ⭐69,615 | 2026-12-29 | 推荐 | 🛡有技能文件 · ⚠带脚本106 · 📜MIT · 🕐1天前更新 | 营销技能包：转化优化、文案、SEO、数据分析与增长工程（2026-12-30实测：sparse拉取skills/成功，53个SKILL.md的frontmatter name+description 53/53齐全，可按需单装（如copywriting）） 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 16 | [scientific-agent-skills](https://github.com/K-Dense-AI/scientific-agent-skills) | 学术 | ⭐62,214 | 2026-12-28 | 推荐 | 🛡有技能文件 · ⚠带脚本776 · 📜MIT · 🕐2天前更新 | 把Agent变成AI科学家：177个科研技能加100多个科学数据库，覆盖生物、化学、医学与药物发现 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 17 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 学术 | ⭐62,205 | 2026-12-30 | 推荐 | 🛡有技能文件 · ⚠带脚本538 · 📜许可证未知 · 🕐0天前更新 | Claude Code学术研究流水线：研究→写作→审稿→修改→定稿 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 18 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 合集 | ⭐61,085 | 2026-12-30 | 参考 | 🚫无技能文件 · ⚠带脚本27 · 📜许可证未知 · 🕐0天前更新 | Claude Code精选资源集：技能、Agent、状态栏、开发工具与插件 |
+| 17 | [academic-research-skills](https://github.com/Imbad0202/academic-research-skills) | 学术 | ⭐62,205 | 2026-12-30 | 推荐 | 🛡有技能文件 · ⚠带脚本538 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐0天前更新 | Claude Code学术研究流水线：研究→写作→审稿→修改→定稿 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
+| 18 | [awesome-claude-code](https://github.com/hesreallyhim/awesome-claude-code) | 合集 | ⭐61,085 | 2026-12-30 | 参考 | 🚫无技能文件 · ⚠带脚本27 · 📜无许可证/未知 · ⬇降级(无技能文件/无许可证) · 🕐0天前更新 | Claude Code精选资源集：技能、Agent、状态栏、开发工具与插件 |
 | 19 | [agentic-awesome-skills](https://github.com/sickn33/agentic-awesome-skills) | 合集 | ⭐55,964 | 2026-12-30 | 谨慎 | 🛡有技能文件 · ⚠带脚本2435 · 📜MIT · 🕐0天前更新 | 4039+可复用Agent技能大合集，带本地目录与选择预览，量大、装前逐个审查 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 20 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 合集 | ⭐54,519 | 2026-12-21 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜MIT · 🕐9天前更新 | OpenClaw 技能精选合集，5 万星 |
-| 21 | [claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 合集 | ⭐38,717 | 2026-12-27 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜MIT · 🕐3天前更新 | Claude Code 技能合集，3.8 万星 |
+| 20 | [awesome-openclaw-skills](https://github.com/VoltAgent/awesome-openclaw-skills) | 合集 | ⭐54,519 | 2026-12-21 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜MIT · ⬇降级(无技能文件) · 🕐9天前更新 | OpenClaw 技能精选合集，5 万星 |
+| 21 | [claude-code-skills](https://github.com/VoltAgent/claude-code-skills) | 合集 | ⭐38,717 | 2026-12-27 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜MIT · ⬇降级(无技能文件) · 🕐3天前更新 | Claude Code 技能合集，3.8 万星 |
 | 22 | [awesome-dsh-plugin](https://github.com/awesome-dsh-plugin/awesome-dsh-plugin) | 合集 | ⭐27,306 | 2026-12-29 | 参考 | 🛡有技能文件 · ⚠带脚本17 · 📜CC0-1.0 · 🕐1天前更新 | DeepSeek Harness插件精选列表，找dsh插件先翻这里 🇨🇳DeepSeek |
-| 23 | [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | 工具 | ⭐26,876 | 2026-03-06 | 推荐 | 🚫无技能文件 · ⚠带脚本40 · 📜Apache-2.0 · 🕐299天前更新 | 智谱开源手机Agent模型与框架，让AI自动操作手机 🇨🇳智谱 |
-| 24 | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 合集 | ⭐23,016 | 2026-12-30 | 推荐 | 🚫无技能文件 · ⚠带脚本13 · 📜MIT · 🕐0天前更新 | 277个即插即用AI专家角色，含64个中国市场原创智能体，支持20种工具 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi |
+| 23 | [Open-AutoGLM](https://github.com/zai-org/Open-AutoGLM) | 工具 | ⭐26,876 | 2026-03-06 | 推荐 | 🚫无技能文件 · ⚠带脚本40 · 📜Apache-2.0 · ⬇降级(无技能文件) · 🕐299天前更新 | 智谱开源手机Agent模型与框架，让AI自动操作手机 🇨🇳智谱 |
+| 24 | [agency-agents-zh](https://github.com/jnMetaCode/agency-agents-zh) | 合集 | ⭐23,016 | 2026-12-30 | 推荐 | 🚫无技能文件 · ⚠带脚本13 · 📜MIT · ⬇降级(无技能文件) · 🕐0天前更新 | 277个即插即用AI专家角色，含64个中国市场原创智能体，支持20种工具 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi |
 | 25 | [SkillOpt](https://github.com/microsoft/SkillOpt) | 进化 | ⭐20,401 | 2026-12-30 | 推荐 | 🛡有技能文件 · ⚠带脚本368 · 📜MIT · 🕐0天前更新 | 微软技能优化器：用轨迹编辑与验证门训练可复用的自然语言技能 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 26 | [clawhub](https://github.com/openclaw/clawhub) | 官方技能库 | ⭐9,608 | 2026-12-30 | 参考 | 🛡有技能文件 · ⚠带脚本17 · 📜MIT · 🕐0天前更新 | OpenClaw官方技能市场ClawHub 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 27 | [chinese-novelist-skill](https://github.com/PenglongHuang/chinese-novelist-skill) | 工具 | ⭐6,883 | 2026-12-27 | 参考 | 🛡有技能文件 · ⚠带脚本10 · 📜MIT · 🕐3天前更新 | AI写小说技能：从零生成10-50章中文小说，适配主流Agent；仓库带赞助链接，装前看清 🇨🇳WorkBuddy/千问办公/DeepSeek |
-| 28 | [AI-Coding-Guide-Zh](https://github.com/KimYx0207/AI-Coding-Guide-Zh) | 合集 | ⭐6,650 | 2026-12-13 | 参考 | 🚫无技能文件 · ⚠带脚本2 · 📜MIT · 🕐17天前更新 | Claude Code、Codex与WorkBuddy中文教程38篇：安装配置、编程实战、日常办公 🇨🇳WorkBuddy |
-| 29 | [WorkBuddyGuide](https://github.com/AlephAITech/WorkBuddyGuide) | 合集 | ⭐4,069 | 2026-11-15 | 推荐 | 🚫无技能文件 · ⚠带脚本1 · 📜MIT · 🕐45天前更新 | WorkBuddy实战蓝皮书：教程、真实工作流、Skills、MCP与多智能体实践 🇨🇳WorkBuddy |
+| 28 | [AI-Coding-Guide-Zh](https://github.com/KimYx0207/AI-Coding-Guide-Zh) | 合集 | ⭐6,650 | 2026-12-13 | 参考 | 🚫无技能文件 · ⚠带脚本2 · 📜MIT · ⬇降级(无技能文件) · 🕐17天前更新 | Claude Code、Codex与WorkBuddy中文教程38篇：安装配置、编程实战、日常办公 🇨🇳WorkBuddy |
+| 29 | [WorkBuddyGuide](https://github.com/AlephAITech/WorkBuddyGuide) | 合集 | ⭐4,069 | 2026-11-15 | 推荐 | 🚫无技能文件 · ⚠带脚本1 · 📜MIT · ⬇降级(无技能文件) · 🕐45天前更新 | WorkBuddy实战蓝皮书：教程、真实工作流、Skills、MCP与多智能体实践 🇨🇳WorkBuddy |
 | 30 | [awesome-short-drama-skills](https://github.com/UnderleveledBuilder/awesome-short-drama-skills) | 视频 | ⭐3,824 | 2026-12-28 | 参考 | 🛡有技能文件 · ⚠带脚本48 · 📜CC0-1.0 · 🕐2天前更新 | AI短剧/漫剧技能包精选：剧本、分镜、Seedance/可灵视频提示词，适配千问、豆包、WorkBuddy等 🇨🇳WorkBuddy/千问办公/Kimi/Coze |
-| 31 | [capcut-mate](https://github.com/Hommy-master/capcut-mate) | 视频 | ⭐2,360 | 2026-12-29 | 参考 | 🚫无技能文件 · ⚠带脚本295 · 📜Apache-2.0 · 🕐1天前更新 | 开源剪映小助手：剪映API+扣子Coze插件，自动生成下载草稿 🇨🇳Coze |
-| 32 | [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 赚钱 | ⭐2,251 | 2026-11-27 | 参考 | 🛡有技能文件 · ⚠带脚本2 · 📜许可证未知 · 🕐33天前更新 | 面向WorkBuddy/Codex的电商视觉创作技能：主图、场景图、详情图25个案例 🇨🇳WorkBuddy |
+| 31 | [capcut-mate](https://github.com/Hommy-master/capcut-mate) | 视频 | ⭐2,360 | 2026-12-29 | 参考 | 🚫无技能文件 · ⚠带脚本295 · 📜Apache-2.0 · ⬇降级(无技能文件) · 🕐1天前更新 | 开源剪映小助手：剪映API+扣子Coze插件，自动生成下载草稿 🇨🇳Coze |
+| 32 | [ecom-details-image](https://github.com/liangdabiao/ecom-details-image) | 赚钱 | ⭐2,251 | 2026-11-27 | 参考 | 🛡有技能文件 · ⚠带脚本2 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐33天前更新 | 面向WorkBuddy/Codex的电商视觉创作技能：主图、场景图、详情图25个案例 🇨🇳WorkBuddy |
 | 33 | [GPT-code-video-skills](https://github.com/zhenbai123/GPT-code-video-skills) | 视频 | ⭐1,980 | 2026-12-28 | 参考 | 🛡有技能文件 · ⚠带脚本4 · 📜MIT · 🕐2天前更新 | GPT代码生成视频技能包，多模型多语言，含视频逆向取证、提示词反推与纯代码动画 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 34 | [ecommerce-visual-copywriting-skill](https://github.com/feichanggege/ecommerce-visual-copywriting-skill) | 赚钱 | ⭐1,978 | 2026-12-22 | 参考 | 🛡有技能文件 · ⚠带脚本6 · 📜MIT · 🕐8天前更新 | 电商视觉文案SOP技能，兼容Claude/Codex/Cursor/WorkBuddy等SKILL.md平台 🇨🇳WorkBuddy/千问办公/DeepSeek |
-| 35 | [muse-skills](https://github.com/jasonbitsmith/muse-skills) | 合集 | ⭐1,833 | 2026-10-20 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜许可证未知 · 🕐71天前更新 | 300条Claude技能：每条一句话痛点加三步做法，点开就能用 |
-| 36 | [open-kimi-ppt-skill](https://github.com/Binaryify/open-kimi-ppt-skill) | 工具 | ⭐1,589 | 2026-08-07 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜许可证未知 · 🗄已归档 · 🕐145天前更新 | 非官方Kimi Slides技能：让Agent生成可编辑PPT，附本地浏览器编辑器 🇨🇳Kimi |
-| 37 | [Muse Video Prompts](https://github.com/apimodels/muse-video-prompts) | 视频 | ⭐1,382 | 2026-12-12 | 参考 | 🚫无技能文件 · ⚠带脚本1 · 📜CC-BY-4.0 · 🕐18天前更新 | 204条X上爆款Muse视频提示词合集，标注原作者 |
+| 35 | [muse-skills](https://github.com/jasonbitsmith/muse-skills) | 合集 | ⭐1,833 | 2026-10-20 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜无许可证/未知 · ⬇降级(无技能文件/无许可证) · 🕐71天前更新 | 300条Claude技能：每条一句话痛点加三步做法，点开就能用 |
+| 36 | [open-kimi-ppt-skill](https://github.com/Binaryify/open-kimi-ppt-skill) | 工具 | ⭐1,589 | 2026-08-07 | 参考 | 🚫无技能文件 · ✅无脚本 · 📜无许可证/未知 · 🗄已归档·不计存活 · ⬇降级(无技能文件/无许可证/已归档) · 🕐145天前更新 | 非官方Kimi Slides技能：让Agent生成可编辑PPT，附本地浏览器编辑器 🇨🇳Kimi |
+| 37 | [Muse Video Prompts](https://github.com/apimodels/muse-video-prompts) | 视频 | ⭐1,382 | 2026-12-12 | 参考 | 🚫无技能文件 · ⚠带脚本1 · 📜CC-BY-4.0 · ⬇降级(无技能文件) · 🕐18天前更新 | 204条X上爆款Muse视频提示词合集，标注原作者 |
 | 38 | [hol-guard](https://github.com/hashgraph-online/hol-guard) | 安全 | ⭐1,278 | 2026-12-30 | 参考 | 🛡有技能文件 · ⚠带脚本5887 · 📜Apache-2.0 · 🕐0天前更新 | Agent安全防护：拦截危险工具、密钥访问、提示注入与恶意包，官方称最多省70% token 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 39 | [Muse Video Prompt](https://github.com/masonmosen/muse-video-prompt-skill) 🧪已实测 | 视频 | ⭐1,273 | 2026-12-26 | 推荐 | 🛡有技能文件 · ⚠带脚本1 · 📜MIT · 🕐4天前更新 | Muse内置视频六段式提示词+长片拼接+抽帧验收，阿澈实测装机（已实测：装机并用抽帧脚本验收过（阿澈实测）） 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 40 | [ai-manju-skills](https://github.com/zhanghao123vip/ai-manju-skills) | 视频 | ⭐1,235 | 2026-11-01 | 参考 | 🛡有技能文件 · ✅无脚本 · 📜MIT · 🕐59天前更新 | 21个题材AI漫剧全流程技能，可用于Claude Code、WorkBuddy、DeepSeek 🇨🇳WorkBuddy/DeepSeek |
 | 41 | [Awesome Muse Skills](https://github.com/aicodedecode/awesome-muse-skills) | 合集 | ⭐1,153 | 2026-12-30 | 谨慎 | 🛡有技能文件 · ⚠带脚本793 · 📜MIT · 🕐0天前更新 | 3485个技能大合集，量大但质量参差，装前逐个审查 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 42 | [MuseAI-Skills](https://github.com/win4r/MuseAI-Skills) | 合集 | ⭐1,086 | 2026-12-01 | 参考 | 🛡有技能文件 · ⚠带脚本1306 · 📜许可证未知 · 🕐29天前更新 | muse.ai技能与运行环境非官方存档：68个技能、工作流与连接器清单 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
+| 42 | [MuseAI-Skills](https://github.com/win4r/MuseAI-Skills) | 合集 | ⭐1,086 | 2026-12-01 | 参考 | 🛡有技能文件 · ⚠带脚本1306 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐29天前更新 | muse.ai技能与运行环境非官方存档：68个技能、工作流与连接器清单 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 43 | [fire-your-seo-agency](https://github.com/leopard627/fire-your-seo-agency) | 赚钱 | ⭐1,057 | 2026-12-15 | 参考 | 🛡有技能文件 · ⚠带脚本6 · 📜MIT · 🕐15天前更新 | SEO/AEO/GEO审计优化技能，自动检查并优化站点在AI搜索中的可见度 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 44 | [unbrowse](https://github.com/unbrowse-ai/unbrowse) | 搜索 | ⭐1,014 | 2026-12-28 | 参考 | 🛡有技能文件 · ⚠带脚本414 · 📜Apache-2.0 · 🕐2天前更新 | 给Agent直连互联网：搜索、阅读并操作X、Reddit、YouTube等站点，零API费 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 45 | [academic-writing-skills](https://github.com/WenyuChiou/academic-writing-skills) | 学术 | ⭐886 | 2026-12-29 | 参考 | 🛡有技能文件 · ⚠带脚本115 · 📜MIT · 🕐1天前更新 | 论文稿件医生：一条命令处理docx/tex，支持Word修订痕迹安全回写，支持中英繁 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
@@ -125,10 +125,10 @@ Please review and install this skill bundle (🎬 Video trio) one by one. Check 
 | 50 | [saas-growth-agents](https://github.com/Pluviobyte/saas-growth-agents) | 赚钱 | ⭐601 | 2026-11-10 | 收录 | 🛡有技能文件 · ⚠带脚本38 · 📜MIT · 🕐50天前更新 | SaaS增长Agent包：新词雷达、关键词找站、竞品外链、目录提交与社媒分析 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 51 | [awesome-social-media-skills](https://github.com/UnderleveledBuilder/awesome-social-media-skills) | 赚钱 | ⭐499 | 2026-12-28 | 参考 | 🛡有技能文件 · ⚠带脚本5 · 📜CC0-1.0 · 🕐2天前更新 | 自媒体运营技能包：小红书/抖音/公众号/B站选题写稿配图发布，适配千问、豆包、WorkBuddy等 🇨🇳WorkBuddy/千问办公/Kimi/Coze |
 | 52 | [Muse-animated-short-film](https://github.com/sonlovinbot-team/Muse-animated-short-film) | 视频 | ⭐411 | 2026-10-31 | 收录 | 🛡有技能文件 · ⚠带脚本1 · 📜MIT · 🕐60天前更新 | Muse AI动画短片技能：从想法到MP4，含角色、剧本、关键帧、配音与剪辑 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 53 | [muse-switcher](https://github.com/lucaisgrowing/muse-switcher) | 工具 | ⭐336 | 2026-12-30 | 参考 | 🚫无技能文件 · ⚠带脚本9 · 📜MIT · 🕐0天前更新 | Meta Muse桌面客户端：多账号隔离切换、额度交接、加密同步与技能/MCP管理 |
-| 54 | [voice-clone-tts](https://github.com/x-half/voice-clone-tts) | 语音 | ⭐323 | 2026-12-12 | 收录 | 🛡有技能文件 · ⚠带脚本1 · 📜许可证未知 · 🕐18天前更新 | Muse语音克隆技能：用一小段参考音频克隆声音，需自备音频、不内置声音 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
+| 53 | [muse-switcher](https://github.com/lucaisgrowing/muse-switcher) | 工具 | ⭐336 | 2026-12-30 | 参考 | 🚫无技能文件 · ⚠带脚本9 · 📜MIT · ⬇降级(无技能文件) · 🕐0天前更新 | Meta Muse桌面客户端：多账号隔离切换、额度交接、加密同步与技能/MCP管理 |
+| 54 | [voice-clone-tts](https://github.com/x-half/voice-clone-tts) | 语音 | ⭐323 | 2026-12-12 | 收录 | 🛡有技能文件 · ⚠带脚本1 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐18天前更新 | Muse语音克隆技能：用一小段参考音频克隆声音，需自备音频、不内置声音 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
 | 55 | [Muse UGC Skills](https://github.com/Frio99/muse-ugc-skills) | 赚钱 | ⭐223 | 2026-12-05 | 推荐 | 🛡有技能文件 · ⚠带脚本4 · 📜MIT · 🕐25天前更新 | AI UGC带货口播全流程：脚本到成片，海外一条50-200美元的活 🇨🇳WorkBuddy/千问办公/DeepSeek/Kimi/Coze/智谱 |
-| 56 | [doubao-workbuddy-qwenwork-skills](https://github.com/ahang1598/doubao-workbuddy-qwenwork-skills) | 合集 | ⭐136 | 2026-12-30 | 收录 | 🛡有技能文件 · ⚠带脚本6365 · 📜许可证未知 · 🕐0天前更新 | 豆包办公、WorkBuddy、千问办公内置skills、专家团与连接器整理 🇨🇳WorkBuddy/千问办公 |
+| 56 | [doubao-workbuddy-qwenwork-skills](https://github.com/ahang1598/doubao-workbuddy-qwenwork-skills) | 合集 | ⭐136 | 2026-12-30 | 收录 | 🛡有技能文件 · ⚠带脚本6365 · 📜无许可证/未知 · ⬇降级(无许可证) · 🕐0天前更新 | 豆包办公、WorkBuddy、千问办公内置skills、专家团与连接器整理 🇨🇳WorkBuddy/千问办公 |
 
 ## 🇨🇳 国产智能体频道（平台一个不落）
 用国产智能体也能装技能，12 个主流平台全覆盖，活目录点「🇨🇳 国产智能体」筛选、按平台过滤，卡片上有每个平台的一键话术：
@@ -151,4 +151,7 @@ Please review and install this skill bundle (🎬 Video trio) one by one. Check 
 想要什么技能？[点这里许愿](https://github.com/HOOERLAB/ai-zh-hub/issues/new?template=wish.yml)，我们帮你找或收录平替。想要专属技能？**99元/单定制**，在许愿池留言写清需求。
 
 ## 📮 投稿
-发现好技能？开 Issue 附仓库链接+一句话说明，验活通过就收录。失效的技能连续 3 天验活不过自动下架。
+发现好技能？开 Issue 附仓库链接+一句话说明，验活通过就收录。失效（404）连续 3 天自动下架（dead_since 在 skills.json 累计，下架记墓碑防复活）；已归档仓库保留在榜但不计存活并标降级。许愿/定制请勿在公开 Issue 里填手机号、密码、支付信息。
+
+## 📄 License
+MIT，见 [LICENSE](LICENSE)。榜内各技能保留其自身许可证。

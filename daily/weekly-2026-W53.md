@@ -1,17 +1,17 @@
-# 🏆 Muse 中文技能周榜 · 2026-W53
+# 🏆 AI 中文技能周榜 · 2026-W53
 
-收录 18 · 存活 18
+收录 56 · 存活 55/56（归档不计存活）· 🧪已实测 4 · 中文说明 56/56
 
 ## 星数 TOP 10
-1. **Superpowers** ⭐345,558 · 编程 · 推荐
-2. **Agent-Reach** ⭐130,139 · 搜索 · 推荐
-3. **Scrapling** ⭐111,001 · 搜索 · 参考
-4. **GPT-code-video-skills** ⭐1,947 · 自动发现 · 收录
-5. **muse-skills** ⭐1,820 · 自动发现 · 收录
-6. **Muse Video Prompts** ⭐1,372 · 视频 · 参考
-7. **hol-guard** ⭐1,264 · 自动发现 · 收录
-8. **Muse Video Prompt** ⭐1,244 · 视频 · 推荐
-9. **Awesome Muse Skills** ⭐1,113 · 合集 · 谨慎
-10. **MuseAI-Skills** ⭐1,078 · 自动发现 · 收录
+1. **Superpowers** ⭐345,838 · 编程 · 推荐
+2. **ECC** ⭐331,977 · 编程 · 推荐
+3. **DeepSeek Harness** ⭐302,771 · 工具 · 推荐
+4. **andrej-karpathy-skills** ⭐244,043 · 编程 · 推荐
+5. **skills** ⭐213,663 · 官方技能库 · 推荐
+6. **prompts.chat** ⭐181,836 · 提示词 · 参考
+7. **graphify** ⭐166,883 · 编程 · 推荐
+8. **Agent-Reach** ⭐131,003 · 搜索 · 推荐
+9. **caveman** ⭐129,551 · 编程 · 参考
+10. **archify** ⭐115,709 · 设计 · 推荐
 
 👉 https://hooerlab.github.io/ai-zh-hub/
