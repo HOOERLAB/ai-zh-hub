@@ -6,7 +6,8 @@
   "zh": "34万星Agent技能框架：需求分析/TDD/审查流程写代码",
   "verdict": "推荐",
   "install": "按这个框架的方法论帮我写代码：https://github.com/obra/superpowers",
-  "tested": true
+  "tested": true,
+  "tested_note": "已实测：真装过验过（阿澈实测）"
  },
  {
   "repo": "affaan-m/ECC",
@@ -219,7 +220,8 @@
   "zh": "Muse内置视频六段式提示词+长片拼接+抽帧验收，阿澈实测装机",
   "verdict": "推荐",
   "install": "把这个仓库的 SKILL.md 和 references 装进我的技能库：https://github.com/masonmosen/muse-video-prompt-skill",
-  "tested": true
+  "tested": true,
+  "tested_note": "已实测：装机并用抽帧脚本验收过（阿澈实测）"
  },
  {
   "repo": "aicodedecode/awesome-muse-skills",
@@ -512,5 +514,29 @@
    "WorkBuddy",
    "千问办公"
   ]
+ },
+ {
+  "repo": "LibreChat-AI/LibreChat",
+  "name": "LibreChat",
+  "cat": "语音",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/LibreChat-AI/LibreChat"
+ },
+ {
+  "repo": "zhaoxuya520/reverse-skill",
+  "name": "reverse-skill",
+  "cat": "学术",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/zhaoxuya520/reverse-skill"
+ },
+ {
+  "repo": "Donchitos/Claude-Code-Game-Studios",
+  "name": "Claude-Code-Game-Studios",
+  "cat": "合集",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/Donchitos/Claude-Code-Game-Studios"
  }
 ]

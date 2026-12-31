@@ -1,0 +1,66 @@
+{
+ "generated": "2026-12-31",
+ "generated_tz": "UTC+8",
+ "total": 59,
+ "alive": 58,
+ "tested": 4,
+ "zh_pending": 3,
+ "top10": [
+  {
+   "repo": "obra/superpowers",
+   "name": "Superpowers",
+   "stars": 346293
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "name": "ECC",
+   "stars": 332372
+  },
+  {
+   "repo": "deepseek-ai/deepseek-harness",
+   "name": "DeepSeek Harness",
+   "stars": 303127
+  },
+  {
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "name": "andrej-karpathy-skills",
+   "stars": 244195
+  },
+  {
+   "repo": "anthropics/skills",
+   "name": "skills",
+   "stars": 213857
+  },
+  {
+   "repo": "f/prompts.chat",
+   "name": "prompts.chat",
+   "stars": 181867
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "name": "graphify",
+   "stars": 167283
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "name": "Agent-Reach",
+   "stars": 131431
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "name": "caveman",
+   "stars": 129658
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "name": "archify",
+   "stars": 116057
+  }
+ ],
+ "new": [
+  "LibreChat-AI/LibreChat",
+  "zhaoxuya520/reverse-skill",
+  "Donchitos/Claude-Code-Game-Studios"
+ ],
+ "delisted": []
+}
