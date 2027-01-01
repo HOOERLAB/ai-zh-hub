@@ -1,0 +1,66 @@
+{
+ "generated": "2027-01-01",
+ "generated_tz": "UTC+8",
+ "total": 62,
+ "alive": 61,
+ "tested": 4,
+ "zh_pending": 6,
+ "top10": [
+  {
+   "repo": "obra/superpowers",
+   "name": "Superpowers",
+   "stars": 346660
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "name": "ECC",
+   "stars": 332811
+  },
+  {
+   "repo": "deepseek-ai/deepseek-harness",
+   "name": "DeepSeek Harness",
+   "stars": 303494
+  },
+  {
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "name": "andrej-karpathy-skills",
+   "stars": 244350
+  },
+  {
+   "repo": "anthropics/skills",
+   "name": "skills",
+   "stars": 214113
+  },
+  {
+   "repo": "f/prompts.chat",
+   "name": "prompts.chat",
+   "stars": 181904
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "name": "graphify",
+   "stars": 167676
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "name": "Agent-Reach",
+   "stars": 131876
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "name": "caveman",
+   "stars": 129792
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "name": "archify",
+   "stars": 116407
+  }
+ ],
+ "new": [
+  "wshobson/agents",
+  "mvanhorn/last30days-skill",
+  "obsidianmd/obsidian-skills"
+ ],
+ "delisted": []
+}

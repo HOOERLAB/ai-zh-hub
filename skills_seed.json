@@ -538,5 +538,29 @@
   "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
   "verdict": "收录",
   "install": "审查并装这个技能：https://github.com/Donchitos/Claude-Code-Game-Studios"
+ },
+ {
+  "repo": "wshobson/agents",
+  "name": "agents",
+  "cat": "合集",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/wshobson/agents"
+ },
+ {
+  "repo": "mvanhorn/last30days-skill",
+  "name": "last30days-skill",
+  "cat": "学术",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/mvanhorn/last30days-skill"
+ },
+ {
+  "repo": "obsidianmd/obsidian-skills",
+  "name": "obsidian-skills",
+  "cat": "合集",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/obsidianmd/obsidian-skills"
  }
 ]
