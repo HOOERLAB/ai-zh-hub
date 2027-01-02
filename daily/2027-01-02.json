@@ -1,0 +1,66 @@
+{
+ "generated": "2027-01-02",
+ "generated_tz": "UTC+8",
+ "total": 65,
+ "alive": 64,
+ "tested": 4,
+ "zh_pending": 9,
+ "top10": [
+  {
+   "repo": "obra/superpowers",
+   "name": "Superpowers",
+   "stars": 347095
+  },
+  {
+   "repo": "affaan-m/ECC",
+   "name": "ECC",
+   "stars": 333273
+  },
+  {
+   "repo": "deepseek-ai/deepseek-harness",
+   "name": "DeepSeek Harness",
+   "stars": 303876
+  },
+  {
+   "repo": "multica-ai/andrej-karpathy-skills",
+   "name": "andrej-karpathy-skills",
+   "stars": 244597
+  },
+  {
+   "repo": "anthropics/skills",
+   "name": "skills",
+   "stars": 214351
+  },
+  {
+   "repo": "f/prompts.chat",
+   "name": "prompts.chat",
+   "stars": 181952
+  },
+  {
+   "repo": "Graphify-Labs/graphify",
+   "name": "graphify",
+   "stars": 168246
+  },
+  {
+   "repo": "Panniantong/Agent-Reach",
+   "name": "Agent-Reach",
+   "stars": 132340
+  },
+  {
+   "repo": "JuliusBrussee/caveman",
+   "name": "caveman",
+   "stars": 129936
+  },
+  {
+   "repo": "tt-a1i/archify",
+   "name": "archify",
+   "stars": 116924
+  }
+ ],
+ "new": [
+  "zhayujie/CowAgent",
+  "alchaincyf/nuwa-skill",
+  "alirezarezvani/claude-skills"
+ ],
+ "delisted": []
+}

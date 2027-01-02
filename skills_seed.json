@@ -562,5 +562,29 @@
   "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
   "verdict": "收录",
   "install": "审查并装这个技能：https://github.com/obsidianmd/obsidian-skills"
+ },
+ {
+  "repo": "zhayujie/CowAgent",
+  "name": "CowAgent",
+  "cat": "合集",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/zhayujie/CowAgent"
+ },
+ {
+  "repo": "alchaincyf/nuwa-skill",
+  "name": "nuwa-skill",
+  "cat": "工具",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/alchaincyf/nuwa-skill"
+ },
+ {
+  "repo": "alirezarezvani/claude-skills",
+  "name": "claude-skills",
+  "cat": "学术",
+  "zh": "⚠中文评测待补（自动发现）：先看原仓库说明，审查后再装",
+  "verdict": "收录",
+  "install": "审查并装这个技能：https://github.com/alirezarezvani/claude-skills"
  }
 ]
